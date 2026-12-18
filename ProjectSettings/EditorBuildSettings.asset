@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: "Assets/Scenes/\u5F52\u5BB6VR/01_\u7A7A\u6559\u5BA4.unity"
+    guid: 2ef976bb86baf224f89d552b9f0b5eda
+  - enabled: 1
+    path: "Assets/Scenes/\u5F52\u5BB6VR/02_\u56DE\u5BB6\u8D70\u5ECA.unity"
+    guid: 41c8a13b8b69b004886523aba8fba9cf
+  - enabled: 1
+    path: "Assets/Scenes/\u5F52\u5BB6VR/03_\u6BCD\u4EB2\u6765\u7535.unity"
+    guid: 1e92e860c9ca2c34682ca47ea4dca3db
+  - enabled: 0
+    path: Assets/Scenes/1.unity
+    guid: f35416680e473484f9ecf8606b72bfe2
+  - enabled: 0
+    path: "Assets/Scenes/\u5F52\u5BB6.unity"
+    guid: a4e420a2d43b3404f9ec4267b5be5524
+  m_configObjects:
+    Unity.XR.PICO.LivePreview.Settings: {fileID: 11400000, guid: 1594d66cbc7506f4eb5a0718614ff87b,
+      type: 2}
+    Unity.XR.PXR.Settings: {fileID: 11400000, guid: 70022d5fb64284644b4b8b6954970a46,
+      type: 2}
+    com.unity.xr.management.loader_settings: {fileID: 11400000, guid: 9fbc074cdf2811c46b9d3fef7172fa1a,
+      type: 2}

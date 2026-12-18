@@ -1,0 +1,91 @@
+{
+  "title": "归家 · 母亲来电",
+  "productionNote": "离线 Windows SAPI 合成中文对白，母亲 Yaoyao，学生 Kangkang。母亲声为电话内声，学生为近身低声；均为合成音。",
+  "totalDuration": 130.766,
+  "lines": [
+    {
+      "speaker": "母亲",
+      "text": "喂？下课了吧。怎么还没回宿舍？晚饭吃了吗？",
+      "file": "voice_00.wav",
+      "pauseAfter": 3.0,
+      "duration": 7.53
+    },
+    {
+      "speaker": "我",
+      "text": "还在教室。吃过了。……还有两道题，没写完。",
+      "file": "voice_01.wav",
+      "pauseAfter": 4.0,
+      "duration": 6.63
+    },
+    {
+      "speaker": "母亲",
+      "text": "我听你说话鼻音有点重。药记得饭后吃。别总是等难受了才想起来。",
+      "file": "voice_02.wav",
+      "pauseAfter": 2.8,
+      "duration": 9.014
+    },
+    {
+      "speaker": "我",
+      "text": "嗯。……今天卷子发了。错的还是那几道。",
+      "file": "voice_03.wav",
+      "pauseAfter": 4.2,
+      "duration": 6.15
+    },
+    {
+      "speaker": "母亲",
+      "text": "没关系。把错题再看一遍。离考试也没几天了，再坚持一下，别着急。",
+      "file": "voice_04.wav",
+      "pauseAfter": 3.5,
+      "duration": 9.554
+    },
+    {
+      "speaker": "我",
+      "text": "我看了。……可是，好像总是记不住。",
+      "file": "voice_05.wav",
+      "pauseAfter": 5.0,
+      "duration": 4.99
+    },
+    {
+      "speaker": "母亲",
+      "text": "那就先放一放，喝口水。今天是不是又坐了一整天？该休息也要休息。",
+      "file": "voice_06.wav",
+      "pauseAfter": 3.0,
+      "duration": 9.304
+    },
+    {
+      "speaker": "我",
+      "text": "嗯。妈……家里，现在在做什么菜？",
+      "file": "voice_07.wav",
+      "pauseAfter": 4.0,
+      "duration": 5.23
+    },
+    {
+      "speaker": "母亲",
+      "text": "给你爸热汤呢。你喜欢的那个冬瓜汤。等你周末回来，再给你做。",
+      "file": "voice_08.wav",
+      "pauseAfter": 4.0,
+      "duration": 8.694
+    },
+    {
+      "speaker": "我",
+      "text": "……那，能不能多放一点虾米？就以前那个味道。",
+      "file": "voice_09.wav",
+      "pauseAfter": 3.5,
+      "duration": 5.93
+    },
+    {
+      "speaker": "母亲",
+      "text": "行，记着呢。别学得太晚，回宿舍把外套穿上。路上慢一点。我先挂了啊。",
+      "file": "voice_10.wav",
+      "pauseAfter": 3.0,
+      "duration": 10.4
+    },
+    {
+      "speaker": "我",
+      "text": "嗯。……你也早点睡。",
+      "file": "voice_11.wav",
+      "pauseAfter": 4.0,
+      "duration": 3.34
+    }
+  ]
+}

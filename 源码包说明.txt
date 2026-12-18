@@ -1,0 +1,26 @@
+《归家》Unity 完整源码工程
+整理日期：2026-11-02
+
+打开方式：
+1. 完整解压压缩包，保留 Rubik_s_cube 文件夹内的相对目录结构。
+2. 在 Unity Hub 中添加 Rubik_s_cube 文件夹，使用 Unity 2022.3.55f1c1 打开。
+3. 首次打开需要重新导入资源，并按 Packages 配置下载 Unity 注册表依赖。
+4. 从 Assets/Scenes/归家VR/01_空教室.unity 开始体验。
+
+源码包包含全部 Assets（含 .meta）、Packages、ProjectSettings，以及两个必需的本地 PICO 依赖：
+- PICO Unity Integration SDK-3.2.0-20250529
+- Unity Live Preview Plugin-1.0.5-20250211
+这两个目录不可改名或遗漏，Packages/manifest.json 使用其相对路径。
+
+还包含归家VR使用说明、验证报告和原工程 README。
+
+源码包省略可重新生成的 Library、Logs、obj、IDE 临时文件、生成的解决方案文件，
+以及本机 Git 历史和已构建的 APK。原工程的 .git 和 1.apk 仍保留在本机。
+
+Assets/homeback.unitypackage 是重复导入包：其中 257 个资源已全部解包，
+SHA256 校验与当前 Assets 中的文件完全一致，因此源码包保留实际资源，省略该重复导入包。
+
+空间说明：原工程 Library 缓存约 20.8 GiB，是目录体积增长的主要来源。
+首次打开工程时 Unity 会重新生成 Library；以后传源码也应继续排除缓存。
+本次没有删除任何场景、脚本、实际素材或 PICO 依赖包。
+递归删除被自动审批拦截，因此本机缓存采用可恢复移出方式整理，尚未释放磁盘空间。

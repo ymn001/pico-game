@@ -1,0 +1,188 @@
+[2026-11-03 01:40:59.246] [PSS] [info] ***********  Log Begin **********
+[2026-11-03 01:40:59.246] [PSS] [info] process id= 35320
+[2026-11-03 01:40:59.246] [PSS] [debug] [35320|15504]streaming_driver_interface_impl.cpp:19 StreamingDriverInterfaceImpl: callback= 0x23410858f80, this= 0x23682c45050
+[2026-11-03 01:40:59.246] [PSS] [error] [35320|15504]streaming_driver_interface_impl.cpp:115 SetTrackingOrigin: streaming not started, this= 0x23682c45050
+[2026-11-03 01:40:59.246] [PSS] [info] [35320|15504]streaming_driver_interface_impl.cpp:24 ConnectToService: connect to service, client_id= ZzZVyhdZXqkKffa2, this= 0x23682c45050
+[2026-11-03 01:40:59.246] [PSS] [info] [35320|15504]streaming_client_impl.cpp:25 ConnectToService: client_id= ZzZVyhdZXqkKffa2, name= 3D Engine, desp= StreamingSceneRender, this= 0x236fd0f9560
+[2026-11-03 01:40:59.247] [PSS] [debug] [35320|10408]streaming_client_impl.cpp:137 InvokeConnectToService: connect to service through the network, port= 54000, this= 0x236fd0f9560
+[2026-11-03 01:40:59.247] [PSS] [debug] [35320|10408]transport_client_tcp3.cpp:34 Start: buffer size(send\recv): 2097152\2097152, this= 0x236ef151780
+[2026-11-03 01:40:59.247] [PSS] [info] [35320|10408]transport_client_tcp3.cpp:59 Start: server= 127.0.0.1:54000, local=0.0.0.0:0, this= 0x236ef151780
+[2026-11-03 01:41:01.285] [PSS] [info] [35320|33672]streaming_client_impl.cpp:62 NotifyConnectResult: network connect to service result= 10061, this= 0x236fd0f9560
+[2026-11-03 01:41:01.285] [PSS] [error] [35320|33672]streaming_client_impl.cpp:64 NotifyConnectResult: connect to service network error= 10061, this= 0x236fd0f9560
+[2026-11-03 01:41:01.285] [PSS] [error] [35320|10408]streaming_driver_interface_impl.cpp:332 NotifyClientConnectResult: connect to service failed, Network Error, this= 0x23682c45050
+[2026-11-03 01:41:01.285] [PSS] [error] [35320|33672]transport_client_tcp3.cpp:129 HandleConnect: connected error= 由于目标计算机积极拒绝，无法连接。, this= 0x236ef151780
+[2026-11-03 01:41:15.226] [PSS] [debug] [35320|15504]streaming_driver_interface_impl.cpp:19 StreamingDriverInterfaceImpl: callback= 0x2385846b9c0, this= 0x2340fda4b40
+[2026-11-03 01:41:15.228] [PSS] [error] [35320|15504]streaming_driver_interface_impl.cpp:115 SetTrackingOrigin: streaming not started, this= 0x2340fda4b40
+[2026-11-03 01:41:15.228] [PSS] [info] [35320|15504]streaming_driver_interface_impl.cpp:24 ConnectToService: connect to service, client_id= CQ4dmRMoXcIK7gVV, this= 0x2340fda4b40
+[2026-11-03 01:41:15.228] [PSS] [info] [35320|15504]streaming_client_impl.cpp:25 ConnectToService: client_id= CQ4dmRMoXcIK7gVV, name= 3D Engine, desp= StreamingSceneRender, this= 0x23411194080
+[2026-11-03 01:41:15.228] [PSS] [debug] [35320|38820]streaming_client_impl.cpp:137 InvokeConnectToService: connect to service through the network, port= 54000, this= 0x23411194080
+[2026-11-03 01:41:15.229] [PSS] [debug] [35320|38820]transport_client_tcp3.cpp:34 Start: buffer size(send\recv): 2097152\2097152, this= 0x236ef1514e0
+[2026-11-03 01:41:15.229] [PSS] [info] [35320|38820]transport_client_tcp3.cpp:59 Start: server= 127.0.0.1:54000, local=0.0.0.0:0, this= 0x236ef1514e0
+[2026-11-03 01:41:17.258] [PSS] [info] [35320|38824]streaming_client_impl.cpp:62 NotifyConnectResult: network connect to service result= 10061, this= 0x23411194080
+[2026-11-03 01:41:17.258] [PSS] [error] [35320|38824]streaming_client_impl.cpp:64 NotifyConnectResult: connect to service network error= 10061, this= 0x23411194080
+[2026-11-03 01:41:17.258] [PSS] [error] [35320|38820]streaming_driver_interface_impl.cpp:332 NotifyClientConnectResult: connect to service failed, Network Error, this= 0x2340fda4b40
+[2026-11-03 01:41:17.258] [PSS] [error] [35320|38824]transport_client_tcp3.cpp:129 HandleConnect: connected error= 由于目标计算机积极拒绝，无法连接。, this= 0x236ef1514e0
+[2026-11-03 01:43:24.603] [PSS] [debug] [35320|15504]streaming_driver_interface_impl.cpp:19 StreamingDriverInterfaceImpl: callback= 0x2385817de60, this= 0x23882002b50
+[2026-11-03 01:43:24.604] [PSS] [error] [35320|15504]streaming_driver_interface_impl.cpp:115 SetTrackingOrigin: streaming not started, this= 0x23882002b50
+[2026-11-03 01:43:24.604] [PSS] [info] [35320|15504]streaming_driver_interface_impl.cpp:24 ConnectToService: connect to service, client_id= pTO5EvmoxGfnOM4K, this= 0x23882002b50
+[2026-11-03 01:43:24.604] [PSS] [info] [35320|15504]streaming_client_impl.cpp:25 ConnectToService: client_id= pTO5EvmoxGfnOM4K, name= 3D Engine, desp= StreamingSceneRender, this= 0x23858506540
+[2026-11-03 01:43:24.604] [PSS] [debug] [35320|12960]streaming_client_impl.cpp:137 InvokeConnectToService: connect to service through the network, port= 54000, this= 0x23858506540
+[2026-11-03 01:43:24.604] [PSS] [debug] [35320|12960]transport_client_tcp3.cpp:34 Start: buffer size(send\recv): 2097152\2097152, this= 0x236ef150d00
+[2026-11-03 01:43:24.604] [PSS] [info] [35320|12960]transport_client_tcp3.cpp:59 Start: server= 127.0.0.1:54000, local=0.0.0.0:0, this= 0x236ef150d00
+[2026-11-03 01:43:26.637] [PSS] [info] [35320|7120]streaming_client_impl.cpp:62 NotifyConnectResult: network connect to service result= 10061, this= 0x23858506540
+[2026-11-03 01:43:26.637] [PSS] [error] [35320|7120]streaming_client_impl.cpp:64 NotifyConnectResult: connect to service network error= 10061, this= 0x23858506540
+[2026-11-03 01:43:26.637] [PSS] [error] [35320|12960]streaming_driver_interface_impl.cpp:332 NotifyClientConnectResult: connect to service failed, Network Error, this= 0x23882002b50
+[2026-11-03 01:43:26.637] [PSS] [error] [35320|7120]transport_client_tcp3.cpp:129 HandleConnect: connected error= 由于目标计算机积极拒绝，无法连接。, this= 0x236ef150d00
+[2026-11-03 01:43:33.889] [PSS] [debug] [35320|15504]streaming_driver_interface_impl.cpp:19 StreamingDriverInterfaceImpl: callback= 0x237809e0510, this= 0x237806c0b50
+[2026-11-03 01:43:33.890] [PSS] [error] [35320|15504]streaming_driver_interface_impl.cpp:115 SetTrackingOrigin: streaming not started, this= 0x237806c0b50
+[2026-11-03 01:43:33.890] [PSS] [info] [35320|15504]streaming_driver_interface_impl.cpp:24 ConnectToService: connect to service, client_id= 2AO7JS8QC2g1imm8, this= 0x237806c0b50
+[2026-11-03 01:43:33.890] [PSS] [info] [35320|15504]streaming_client_impl.cpp:25 ConnectToService: client_id= 2AO7JS8QC2g1imm8, name= 3D Engine, desp= StreamingSceneRender, this= 0x23411ae15b0
+[2026-11-03 01:43:33.890] [PSS] [debug] [35320|37084]streaming_client_impl.cpp:137 InvokeConnectToService: connect to service through the network, port= 54000, this= 0x23411ae15b0
+[2026-11-03 01:43:33.890] [PSS] [debug] [35320|37084]transport_client_tcp3.cpp:34 Start: buffer size(send\recv): 2097152\2097152, this= 0x236ef151780
+[2026-11-03 01:43:33.890] [PSS] [info] [35320|37084]transport_client_tcp3.cpp:59 Start: server= 127.0.0.1:54000, local=0.0.0.0:0, this= 0x236ef151780
+[2026-11-03 01:43:35.938] [PSS] [info] [35320|37036]streaming_client_impl.cpp:62 NotifyConnectResult: network connect to service result= 10061, this= 0x23411ae15b0
+[2026-11-03 01:43:35.938] [PSS] [error] [35320|37036]streaming_client_impl.cpp:64 NotifyConnectResult: connect to service network error= 10061, this= 0x23411ae15b0
+[2026-11-03 01:43:35.938] [PSS] [error] [35320|37036]transport_client_tcp3.cpp:129 HandleConnect: connected error= 由于目标计算机积极拒绝，无法连接。, this= 0x236ef151780
+[2026-11-03 01:43:35.938] [PSS] [error] [35320|37084]streaming_driver_interface_impl.cpp:332 NotifyClientConnectResult: connect to service failed, Network Error, this= 0x237806c0b50
+[2026-12-13 02:17:44.424] [PSS] [info] ***********  Log Begin **********
+[2026-12-13 02:17:44.424] [PSS] [info] process id= 35708
+[2026-12-13 02:17:44.424] [PSS] [debug] [35708|23092]streaming_driver_interface_impl.cpp:19 StreamingDriverInterfaceImpl: callback= 0x2a98d82cd20, this= 0x2a98eb2d390
+[2026-12-13 02:17:44.424] [PSS] [error] [35708|23092]streaming_driver_interface_impl.cpp:115 SetTrackingOrigin: streaming not started, this= 0x2a98eb2d390
+[2026-12-13 02:17:44.424] [PSS] [info] [35708|23092]streaming_driver_interface_impl.cpp:24 ConnectToService: connect to service, client_id= d4leRoaxHaXlacc6, this= 0x2a98eb2d390
+[2026-12-13 02:17:44.424] [PSS] [info] [35708|23092]streaming_client_impl.cpp:25 ConnectToService: client_id= d4leRoaxHaXlacc6, name= 3D Engine, desp= StreamingSceneRender, this= 0x2a98378ff80
+[2026-12-13 02:17:44.425] [PSS] [debug] [35708|24776]streaming_client_impl.cpp:137 InvokeConnectToService: connect to service through the network, port= 54000, this= 0x2a98378ff80
+[2026-12-13 02:17:44.425] [PSS] [debug] [35708|24776]transport_client_tcp3.cpp:34 Start: buffer size(send\recv): 2097152\2097152, this= 0x2ad257a0190
+[2026-12-13 02:17:44.425] [PSS] [info] [35708|24776]transport_client_tcp3.cpp:59 Start: server= 127.0.0.1:54000, local=0.0.0.0:0, this= 0x2ad257a0190
+[2026-12-13 02:17:46.472] [PSS] [info] [35708|34848]streaming_client_impl.cpp:62 NotifyConnectResult: network connect to service result= 10061, this= 0x2a98378ff80
+[2026-12-13 02:17:46.472] [PSS] [error] [35708|34848]streaming_client_impl.cpp:64 NotifyConnectResult: connect to service network error= 10061, this= 0x2a98378ff80
+[2026-12-13 02:17:46.473] [PSS] [error] [35708|24776]streaming_driver_interface_impl.cpp:332 NotifyClientConnectResult: connect to service failed, Network Error, this= 0x2a98eb2d390
+[2026-12-13 02:17:46.474] [PSS] [error] [35708|34848]transport_client_tcp3.cpp:129 HandleConnect: connected error= 由于目标计算机积极拒绝，无法连接。, this= 0x2ad257a0190
+[2026-12-18 17:42:33.409] [PSS] [info] ***********  Log Begin **********
+[2026-12-18 17:42:33.410] [PSS] [info] process id= 5232
+[2026-12-18 17:42:33.410] [PSS] [debug] [5232|37396]streaming_driver_interface_impl.cpp:19 StreamingDriverInterfaceImpl: callback= 0x1eacde0cc60, this= 0x1eadcd8f210
+[2026-12-18 17:42:33.410] [PSS] [error] [5232|37396]streaming_driver_interface_impl.cpp:115 SetTrackingOrigin: streaming not started, this= 0x1eadcd8f210
+[2026-12-18 17:42:33.410] [PSS] [info] [5232|37396]streaming_driver_interface_impl.cpp:24 ConnectToService: connect to service, client_id= E2ZrFJos1KS8BrCd, this= 0x1eadcd8f210
+[2026-12-18 17:42:33.411] [PSS] [info] [5232|37396]streaming_client_impl.cpp:25 ConnectToService: client_id= E2ZrFJos1KS8BrCd, name= 3D Engine, desp= StreamingSceneRender, this= 0x1ea38bd4200
+[2026-12-18 17:42:33.411] [PSS] [debug] [5232|2208]streaming_client_impl.cpp:137 InvokeConnectToService: connect to service through the network, port= 54000, this= 0x1ea38bd4200
+[2026-12-18 17:42:33.411] [PSS] [debug] [5232|2208]transport_client_tcp3.cpp:34 Start: buffer size(send\recv): 2097152\2097152, this= 0x1ea28604a90
+[2026-12-18 17:42:33.411] [PSS] [info] [5232|2208]transport_client_tcp3.cpp:59 Start: server= 127.0.0.1:54000, local=0.0.0.0:0, this= 0x1ea28604a90
+[2026-12-18 17:42:33.412] [PSS] [info] [5232|25004]streaming_client_impl.cpp:62 NotifyConnectResult: network connect to service result= 0, this= 0x1ea38bd4200
+[2026-12-18 17:42:33.412] [PSS] [debug] [5232|2208]streaming_client_impl.cpp:150 InvokeConnectToServiceByRpc: begin to connect to service by rpc, this= 0x1ea38bd4200
+[2026-12-18 17:42:33.412] [PSS] [debug] [5232|25004]transport_client_tcp3.cpp:136 HandleConnect: local= 127.0.0.1:52238, this= 0x1ea28604a90
+[2026-12-18 17:42:33.412] [PSS] [info] [5232|2208]rpc.cpp:81 Start: start, request id begin from 7504, this= 0x1ead55b25c0
+[2026-12-18 17:42:33.415] [PSS] [debug] [5232|2208]streaming_client_impl.cpp:171 InvokeConnectToServiceByRpc: connecting to service success, client_id= E2ZrFJos1KS8BrCd, this= 0x1ea38bd4200
+[2026-12-18 17:42:33.421] [PSS] [info] [5232|2208]streaming_client_impl.cpp:238 HandleConnectToServiceResp: connect response {result { description: "Success" } client_id: "E2ZrFJos1KS8BrCd" service_id: "xre_oFpbh4z4" service_version: "2.2.4.4"}, this= 0x1ea38bd4200
+[2026-12-18 17:42:33.421] [PSS] [info] [5232|2208]streaming_driver_interface_impl.cpp:326 NotifyClientConnectResult: client connected, client_id= E2ZrFJos1KS8BrCd, service_version= 2.2.4.4, this= 0x1eadcd8f210
+[2026-12-18 17:43:02.509] [PSS] [info] [5232|37396]streaming_driver_interface_impl.cpp:34 DisconnectFromService: disconnect from service, client_id= E2ZrFJos1KS8BrCd, this= 0x1eadcd8f210
+[2026-12-18 17:43:02.509] [PSS] [info] [5232|37396]streaming_client_impl.cpp:37 DisconnectFromService: disconnect from service, this= 0x1ea38bd4200
+[2026-12-18 17:43:02.509] [PSS] [debug] [5232|2208]streaming_client_impl.cpp:175 InvokeDisconnectFromService: disconnect from service, this= 0x1ea38bd4200
+[2026-12-18 17:43:02.509] [PSS] [debug] [5232|2208]streaming_client_impl.cpp:253 HandleDisconnectFromServiceResp: disconnect response {}, this= 0x1ea38bd4200
+[2026-12-18 17:43:02.509] [PSS] [debug] [5232|2208]transport_client_tcp3.cpp:79 Stop: called, this= 0x1ea28604a90
+[2026-12-18 17:43:02.509] [PSS] [debug] [5232|2208]transport_client_tcp3.cpp:79 Stop: called, this= 0x1ea28604a90
+[2026-12-18 17:43:02.509] [PSS] [debug] [5232|2208]streaming_client_impl.cpp:194 InvokeDisconnectFromService: disconnect from service, {client_id: "E2ZrFJos1KS8BrCd"}, this= 0x1ea38bd4200
+[2026-12-18 17:43:02.510] [PSS] [info] [5232|37396]streaming_client_impl.cpp:44 DisconnectFromService: disconnect from service completed, this= 0x1ea38bd4200
+[2026-12-18 17:43:02.510] [PSS] [debug] [5232|25004]transport_client_tcp3.cpp:190 operator (): close socket
+[2026-12-18 17:43:02.510] [PSS] [error] [5232|25004]transport_client_tcp3.cpp:210 HandleReceiveDataResult: receive error= 1236, msg= 由本地系统中止网络连接。
+[2026-12-18 17:43:02.510] [PSS] [error] [5232|25004]transport_client_tcp3.cpp:157 HandleAsyncError: error code: 1236, this= 0x1ea28604a90
+[2026-12-18 17:43:02.510] [PSS] [error] [5232|25004]transport_client_tcp3.cpp:102 ReceiveDataLoop: "not connected", !running_, this= 0x1ea28604a90
+[2026-12-18 17:43:09.722] [PSS] [debug] [5232|37396]streaming_driver_interface_impl.cpp:19 StreamingDriverInterfaceImpl: callback= 0x1ec008d1480, this= 0x1ea1fd61160
+[2026-12-18 17:43:09.723] [PSS] [error] [5232|37396]streaming_driver_interface_impl.cpp:115 SetTrackingOrigin: streaming not started, this= 0x1ea1fd61160
+[2026-12-18 17:43:09.723] [PSS] [info] [5232|37396]streaming_driver_interface_impl.cpp:24 ConnectToService: connect to service, client_id= ZLLAekJGRtHpR1LI, this= 0x1ea1fd61160
+[2026-12-18 17:43:09.723] [PSS] [info] [5232|37396]streaming_client_impl.cpp:25 ConnectToService: client_id= ZLLAekJGRtHpR1LI, name= 3D Engine, desp= StreamingSceneRender, this= 0x1ec0cd67f50
+[2026-12-18 17:43:09.723] [PSS] [debug] [5232|23796]streaming_client_impl.cpp:137 InvokeConnectToService: connect to service through the network, port= 54000, this= 0x1ec0cd67f50
+[2026-12-18 17:43:09.724] [PSS] [debug] [5232|23796]transport_client_tcp3.cpp:34 Start: buffer size(send\recv): 2097152\2097152, this= 0x1ea28606a10
+[2026-12-18 17:43:09.724] [PSS] [info] [5232|23796]transport_client_tcp3.cpp:59 Start: server= 127.0.0.1:54000, local=0.0.0.0:0, this= 0x1ea28606a10
+[2026-12-18 17:43:09.724] [PSS] [info] [5232|4852]streaming_client_impl.cpp:62 NotifyConnectResult: network connect to service result= 0, this= 0x1ec0cd67f50
+[2026-12-18 17:43:09.724] [PSS] [debug] [5232|4852]transport_client_tcp3.cpp:136 HandleConnect: local= 127.0.0.1:53198, this= 0x1ea28606a10
+[2026-12-18 17:43:09.724] [PSS] [debug] [5232|23796]streaming_client_impl.cpp:150 InvokeConnectToServiceByRpc: begin to connect to service by rpc, this= 0x1ec0cd67f50
+[2026-12-18 17:43:09.724] [PSS] [info] [5232|23796]rpc.cpp:81 Start: start, request id begin from 58, this= 0x1ea383dbc00
+[2026-12-18 17:43:09.724] [PSS] [debug] [5232|23796]streaming_client_impl.cpp:171 InvokeConnectToServiceByRpc: connecting to service success, client_id= ZLLAekJGRtHpR1LI, this= 0x1ec0cd67f50
+[2026-12-18 17:43:09.725] [PSS] [info] [5232|23796]streaming_client_impl.cpp:238 HandleConnectToServiceResp: connect response {result { description: "Success" } client_id: "ZLLAekJGRtHpR1LI" service_id: "xre_oFpbh4z4" service_version: "2.2.4.4"}, this= 0x1ec0cd67f50
+[2026-12-18 17:43:09.725] [PSS] [info] [5232|23796]streaming_driver_interface_impl.cpp:326 NotifyClientConnectResult: client connected, client_id= ZLLAekJGRtHpR1LI, service_version= 2.2.4.4, this= 0x1ea1fd61160
+[2026-12-18 17:43:09.727] [PSS] [info] [5232|37396]streaming_driver_interface_impl.cpp:50 StartStreaming: start streaming, {width: 1920 height: 1920 frame_rate: 72}, this= 0x1ea1fd61160
+[2026-12-18 17:43:39.482] [PSS] [info] [5232|37396]streaming_driver_interface_impl.cpp:34 DisconnectFromService: disconnect from service, client_id= ZLLAekJGRtHpR1LI, this= 0x1ea1fd61160
+[2026-12-18 17:43:39.482] [PSS] [info] [5232|37396]streaming_client_impl.cpp:37 DisconnectFromService: disconnect from service, this= 0x1ec0cd67f50
+[2026-12-18 17:43:39.483] [PSS] [debug] [5232|23796]streaming_client_impl.cpp:175 InvokeDisconnectFromService: disconnect from service, this= 0x1ec0cd67f50
+[2026-12-18 17:43:39.483] [PSS] [debug] [5232|23796]streaming_client_impl.cpp:253 HandleDisconnectFromServiceResp: disconnect response {}, this= 0x1ec0cd67f50
+[2026-12-18 17:43:39.483] [PSS] [debug] [5232|23796]transport_client_tcp3.cpp:79 Stop: called, this= 0x1ea28606a10
+[2026-12-18 17:43:39.483] [PSS] [debug] [5232|23796]transport_client_tcp3.cpp:79 Stop: called, this= 0x1ea28606a10
+[2026-12-18 17:43:39.483] [PSS] [debug] [5232|23796]streaming_client_impl.cpp:194 InvokeDisconnectFromService: disconnect from service, {client_id: "ZLLAekJGRtHpR1LI"}, this= 0x1ec0cd67f50
+[2026-12-18 17:43:39.483] [PSS] [info] [5232|37396]streaming_client_impl.cpp:44 DisconnectFromService: disconnect from service completed, this= 0x1ec0cd67f50
+[2026-12-18 17:43:39.483] [PSS] [debug] [5232|4852]transport_client_tcp3.cpp:190 operator (): close socket
+[2026-12-18 17:43:39.483] [PSS] [error] [5232|4852]transport_client_tcp3.cpp:210 HandleReceiveDataResult: receive error= 1236, msg= 由本地系统中止网络连接。
+[2026-12-18 17:43:39.483] [PSS] [error] [5232|4852]transport_client_tcp3.cpp:157 HandleAsyncError: error code: 1236, this= 0x1ea28606a10
+[2026-12-18 17:43:39.483] [PSS] [error] [5232|4852]transport_client_tcp3.cpp:102 ReceiveDataLoop: "not connected", !running_, this= 0x1ea28606a10
+[2026-12-18 17:43:46.517] [PSS] [debug] [5232|37396]streaming_driver_interface_impl.cpp:19 StreamingDriverInterfaceImpl: callback= 0x1ec00e283b0, this= 0x1ea297e7b40
+[2026-12-18 17:43:46.518] [PSS] [error] [5232|37396]streaming_driver_interface_impl.cpp:115 SetTrackingOrigin: streaming not started, this= 0x1ea297e7b40
+[2026-12-18 17:43:46.518] [PSS] [info] [5232|37396]streaming_driver_interface_impl.cpp:24 ConnectToService: connect to service, client_id= ufCSpZCMYDmylLpp, this= 0x1ea297e7b40
+[2026-12-18 17:43:46.518] [PSS] [info] [5232|37396]streaming_client_impl.cpp:25 ConnectToService: client_id= ufCSpZCMYDmylLpp, name= 3D Engine, desp= StreamingSceneRender, this= 0x1eadcd8ea40
+[2026-12-18 17:43:46.518] [PSS] [debug] [5232|37068]streaming_client_impl.cpp:137 InvokeConnectToService: connect to service through the network, port= 54000, this= 0x1eadcd8ea40
+[2026-12-18 17:43:46.518] [PSS] [debug] [5232|37068]transport_client_tcp3.cpp:34 Start: buffer size(send\recv): 2097152\2097152, this= 0x1ea286032f0
+[2026-12-18 17:43:46.519] [PSS] [info] [5232|37068]transport_client_tcp3.cpp:59 Start: server= 127.0.0.1:54000, local=0.0.0.0:0, this= 0x1ea286032f0
+[2026-12-18 17:43:46.519] [PSS] [info] [5232|34448]streaming_client_impl.cpp:62 NotifyConnectResult: network connect to service result= 0, this= 0x1eadcd8ea40
+[2026-12-18 17:43:46.519] [PSS] [debug] [5232|34448]transport_client_tcp3.cpp:136 HandleConnect: local= 127.0.0.1:52905, this= 0x1ea286032f0
+[2026-12-18 17:43:46.519] [PSS] [debug] [5232|37068]streaming_client_impl.cpp:150 InvokeConnectToServiceByRpc: begin to connect to service by rpc, this= 0x1eadcd8ea40
+[2026-12-18 17:43:46.519] [PSS] [info] [5232|37068]rpc.cpp:81 Start: start, request id begin from 9210, this= 0x1eb77bd2210
+[2026-12-18 17:43:46.519] [PSS] [debug] [5232|37068]streaming_client_impl.cpp:171 InvokeConnectToServiceByRpc: connecting to service success, client_id= ufCSpZCMYDmylLpp, this= 0x1eadcd8ea40
+[2026-12-18 17:43:46.520] [PSS] [info] [5232|37068]streaming_client_impl.cpp:238 HandleConnectToServiceResp: connect response {result { description: "Success" } client_id: "ufCSpZCMYDmylLpp" service_id: "xre_oFpbh4z4" service_version: "2.2.4.4"}, this= 0x1eadcd8ea40
+[2026-12-18 17:43:46.520] [PSS] [info] [5232|37068]streaming_driver_interface_impl.cpp:326 NotifyClientConnectResult: client connected, client_id= ufCSpZCMYDmylLpp, service_version= 2.2.4.4, this= 0x1ea297e7b40
+[2026-12-18 17:43:46.521] [PSS] [info] [5232|37396]streaming_driver_interface_impl.cpp:50 StartStreaming: start streaming, {width: 1920 height: 1920 frame_rate: 72}, this= 0x1ea297e7b40
+[2026-12-18 17:56:17.061] [PSS] [info] [5232|37396]streaming_driver_interface_impl.cpp:34 DisconnectFromService: disconnect from service, client_id= ufCSpZCMYDmylLpp, this= 0x1ea297e7b40
+[2026-12-18 17:56:17.061] [PSS] [info] [5232|37396]streaming_client_impl.cpp:37 DisconnectFromService: disconnect from service, this= 0x1eadcd8ea40
+[2026-12-18 17:56:17.061] [PSS] [debug] [5232|37068]streaming_client_impl.cpp:175 InvokeDisconnectFromService: disconnect from service, this= 0x1eadcd8ea40
+[2026-12-18 17:56:17.061] [PSS] [debug] [5232|37068]streaming_client_impl.cpp:253 HandleDisconnectFromServiceResp: disconnect response {}, this= 0x1eadcd8ea40
+[2026-12-18 17:56:17.061] [PSS] [debug] [5232|37068]transport_client_tcp3.cpp:79 Stop: called, this= 0x1ea286032f0
+[2026-12-18 17:56:17.061] [PSS] [debug] [5232|37068]transport_client_tcp3.cpp:79 Stop: called, this= 0x1ea286032f0
+[2026-12-18 17:56:17.062] [PSS] [debug] [5232|37068]streaming_client_impl.cpp:194 InvokeDisconnectFromService: disconnect from service, {client_id: "ufCSpZCMYDmylLpp"}, this= 0x1eadcd8ea40
+[2026-12-18 17:56:17.062] [PSS] [info] [5232|37396]streaming_client_impl.cpp:44 DisconnectFromService: disconnect from service completed, this= 0x1eadcd8ea40
+[2026-12-18 17:56:17.062] [PSS] [debug] [5232|34448]transport_client_tcp3.cpp:190 operator (): close socket
+[2026-12-18 17:56:17.062] [PSS] [error] [5232|34448]transport_client_tcp3.cpp:210 HandleReceiveDataResult: receive error= 1236, msg= 由本地系统中止网络连接。
+[2026-12-18 17:56:17.062] [PSS] [error] [5232|34448]transport_client_tcp3.cpp:157 HandleAsyncError: error code: 1236, this= 0x1ea286032f0
+[2026-12-18 17:56:17.062] [PSS] [error] [5232|34448]transport_client_tcp3.cpp:102 ReceiveDataLoop: "not connected", !running_, this= 0x1ea286032f0
+[2026-12-18 17:56:33.013] [PSS] [debug] [5232|37396]streaming_driver_interface_impl.cpp:19 StreamingDriverInterfaceImpl: callback= 0x1eacd796e40, this= 0x1ea202c55f0
+[2026-12-18 17:56:33.016] [PSS] [error] [5232|37396]streaming_driver_interface_impl.cpp:115 SetTrackingOrigin: streaming not started, this= 0x1ea202c55f0
+[2026-12-18 17:56:33.016] [PSS] [info] [5232|37396]streaming_driver_interface_impl.cpp:24 ConnectToService: connect to service, client_id= qW9BkVzcLUJQPcYC, this= 0x1ea202c55f0
+[2026-12-18 17:56:33.016] [PSS] [info] [5232|37396]streaming_client_impl.cpp:25 ConnectToService: client_id= qW9BkVzcLUJQPcYC, name= 3D Engine, desp= StreamingSceneRender, this= 0x1ea1dde4290
+[2026-12-18 17:56:33.016] [PSS] [debug] [5232|12636]streaming_client_impl.cpp:137 InvokeConnectToService: connect to service through the network, port= 54000, this= 0x1ea1dde4290
+[2026-12-18 17:56:33.016] [PSS] [debug] [5232|12636]transport_client_tcp3.cpp:34 Start: buffer size(send\recv): 2097152\2097152, this= 0x1ea286047f0
+[2026-12-18 17:56:33.017] [PSS] [info] [5232|12636]transport_client_tcp3.cpp:59 Start: server= 127.0.0.1:54000, local=0.0.0.0:0, this= 0x1ea286047f0
+[2026-12-18 17:56:33.017] [PSS] [info] [5232|41844]streaming_client_impl.cpp:62 NotifyConnectResult: network connect to service result= 0, this= 0x1ea1dde4290
+[2026-12-18 17:56:33.017] [PSS] [debug] [5232|41844]transport_client_tcp3.cpp:136 HandleConnect: local= 127.0.0.1:49403, this= 0x1ea286047f0
+[2026-12-18 17:56:33.017] [PSS] [debug] [5232|12636]streaming_client_impl.cpp:150 InvokeConnectToServiceByRpc: begin to connect to service by rpc, this= 0x1ea1dde4290
+[2026-12-18 17:56:33.017] [PSS] [info] [5232|12636]rpc.cpp:81 Start: start, request id begin from 3302, this= 0x1ea1dde32b0
+[2026-12-18 17:56:33.018] [PSS] [debug] [5232|12636]streaming_client_impl.cpp:171 InvokeConnectToServiceByRpc: connecting to service success, client_id= qW9BkVzcLUJQPcYC, this= 0x1ea1dde4290
+[2026-12-18 17:56:33.020] [PSS] [info] [5232|12636]streaming_client_impl.cpp:238 HandleConnectToServiceResp: connect response {result { description: "Success" } client_id: "qW9BkVzcLUJQPcYC" service_id: "xre_oFpbh4z4" service_version: "2.2.4.4"}, this= 0x1ea1dde4290
+[2026-12-18 17:56:33.020] [PSS] [info] [5232|12636]streaming_driver_interface_impl.cpp:326 NotifyClientConnectResult: client connected, client_id= qW9BkVzcLUJQPcYC, service_version= 2.2.4.4, this= 0x1ea202c55f0
+[2026-12-18 20:09:15.266] [PSS] [error] [5232|41844]transport_client_tcp3.cpp:210 HandleReceiveDataResult: receive error= 10054, msg= 远程主机强迫关闭了一个现有的连接。
+[2026-12-18 20:09:15.268] [PSS] [error] [5232|41844]transport_client_tcp3.cpp:157 HandleAsyncError: error code: 10054, this= 0x1ea286047f0
+[2026-12-18 20:09:15.269] [PSS] [info] [5232|41844]streaming_client_impl.cpp:77 NotifyDisconnect: network disconnect, result= 10054, this= 0x1ea1dde4290
+[2026-12-18 20:09:15.270] [PSS] [debug] [5232|41844]transport_client_tcp3.cpp:171 HandleAsyncError: close socket, this= 0x1ea286047f0
+[2026-12-18 20:09:15.270] [PSS] [debug] [5232|12636]streaming_client_impl.cpp:218 HandleNetworkDisconnect: handle network disconnect,reason= 10054, this= 0x1ea1dde4290
+[2026-12-18 20:09:15.270] [PSS] [error] [5232|41844]transport_client_tcp3.cpp:102 ReceiveDataLoop: "not connected", !running_, this= 0x1ea286047f0
+[2026-12-18 20:09:15.271] [PSS] [debug] [5232|12636]transport_client_tcp3.cpp:79 Stop: called, this= 0x1ea286047f0
+[2026-12-18 20:57:52.520] [PSS] [debug] [5232|37396]streaming_driver_interface_impl.cpp:19 StreamingDriverInterfaceImpl: callback= 0x1ea17d9aed0, this= 0x1e9fb0f1080
+[2026-12-18 20:57:52.525] [PSS] [error] [5232|37396]streaming_driver_interface_impl.cpp:115 SetTrackingOrigin: streaming not started, this= 0x1e9fb0f1080
+[2026-12-18 20:57:52.525] [PSS] [info] [5232|37396]streaming_driver_interface_impl.cpp:24 ConnectToService: connect to service, client_id= jbSjCmOyhPtZgnvJ, this= 0x1e9fb0f1080
+[2026-12-18 20:57:52.525] [PSS] [info] [5232|37396]streaming_client_impl.cpp:25 ConnectToService: client_id= jbSjCmOyhPtZgnvJ, name= 3D Engine, desp= StreamingSceneRender, this= 0x1eb7746ee60
+[2026-12-18 20:57:52.526] [PSS] [debug] [5232|46360]streaming_client_impl.cpp:137 InvokeConnectToService: connect to service through the network, port= 54000, this= 0x1eb7746ee60
+[2026-12-18 20:57:52.526] [PSS] [debug] [5232|46360]transport_client_tcp3.cpp:34 Start: buffer size(send\recv): 2097152\2097152, this= 0x1ea28607730
+[2026-12-18 20:57:52.527] [PSS] [info] [5232|46360]transport_client_tcp3.cpp:59 Start: server= 127.0.0.1:54000, local=0.0.0.0:0, this= 0x1ea28607730
+[2026-12-18 20:57:52.527] [PSS] [info] [5232|17484]streaming_client_impl.cpp:62 NotifyConnectResult: network connect to service result= 0, this= 0x1eb7746ee60
+[2026-12-18 20:57:52.527] [PSS] [debug] [5232|46360]streaming_client_impl.cpp:150 InvokeConnectToServiceByRpc: begin to connect to service by rpc, this= 0x1eb7746ee60
+[2026-12-18 20:57:52.527] [PSS] [debug] [5232|17484]transport_client_tcp3.cpp:136 HandleConnect: local= 127.0.0.1:54476, this= 0x1ea28607730
+[2026-12-18 20:57:52.527] [PSS] [info] [5232|46360]rpc.cpp:81 Start: start, request id begin from 2535, this= 0x1ea184d30d0
+[2026-12-18 20:57:52.529] [PSS] [debug] [5232|46360]streaming_client_impl.cpp:171 InvokeConnectToServiceByRpc: connecting to service success, client_id= jbSjCmOyhPtZgnvJ, this= 0x1eb7746ee60
+[2026-12-18 20:57:52.534] [PSS] [info] [5232|46360]streaming_client_impl.cpp:238 HandleConnectToServiceResp: connect response {result { description: "Success" } client_id: "jbSjCmOyhPtZgnvJ" service_id: "xre_JLyolhsR" service_version: "2.2.4.4"}, this= 0x1eb7746ee60
+[2026-12-18 20:57:52.534] [PSS] [info] [5232|46360]streaming_driver_interface_impl.cpp:326 NotifyClientConnectResult: client connected, client_id= jbSjCmOyhPtZgnvJ, service_version= 2.2.4.4, this= 0x1e9fb0f1080
+[2026-12-18 21:02:56.150] [PSS] [info] [5232|37396]streaming_driver_interface_impl.cpp:34 DisconnectFromService: disconnect from service, client_id= jbSjCmOyhPtZgnvJ, this= 0x1e9fb0f1080
+[2026-12-18 21:02:56.150] [PSS] [info] [5232|37396]streaming_client_impl.cpp:37 DisconnectFromService: disconnect from service, this= 0x1eb7746ee60
+[2026-12-18 21:02:56.150] [PSS] [debug] [5232|46360]streaming_client_impl.cpp:175 InvokeDisconnectFromService: disconnect from service, this= 0x1eb7746ee60
+[2026-12-18 21:02:56.150] [PSS] [debug] [5232|46360]streaming_client_impl.cpp:253 HandleDisconnectFromServiceResp: disconnect response {}, this= 0x1eb7746ee60
+[2026-12-18 21:02:56.150] [PSS] [debug] [5232|46360]transport_client_tcp3.cpp:79 Stop: called, this= 0x1ea28607730
+[2026-12-18 21:02:56.151] [PSS] [debug] [5232|46360]transport_client_tcp3.cpp:79 Stop: called, this= 0x1ea28607730
+[2026-12-18 21:02:56.151] [PSS] [debug] [5232|46360]streaming_client_impl.cpp:194 InvokeDisconnectFromService: disconnect from service, {client_id: "jbSjCmOyhPtZgnvJ"}, this= 0x1eb7746ee60
+[2026-12-18 21:02:56.151] [PSS] [debug] [5232|17484]transport_client_tcp3.cpp:190 operator (): close socket
+[2026-12-18 21:02:56.151] [PSS] [info] [5232|37396]streaming_client_impl.cpp:44 DisconnectFromService: disconnect from service completed, this= 0x1eb7746ee60
+[2026-12-18 21:02:56.151] [PSS] [error] [5232|17484]transport_client_tcp3.cpp:210 HandleReceiveDataResult: receive error= 1236, msg= 由本地系统中止网络连接。
+[2026-12-18 21:02:56.151] [PSS] [error] [5232|17484]transport_client_tcp3.cpp:157 HandleAsyncError: error code: 1236, this= 0x1ea28607730
+[2026-12-18 21:02:56.151] [PSS] [error] [5232|17484]transport_client_tcp3.cpp:102 ReceiveDataLoop: "not connected", !running_, this= 0x1ea28607730

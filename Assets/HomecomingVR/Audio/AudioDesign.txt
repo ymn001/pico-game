@@ -1,0 +1,15 @@
+离线制作的《归家》音频素材
+
+对白：Dialogue.json 为字幕与自然停顿的单一内容源；voice_00.wav—voice_11.wav 按序对应，完整通话约 130.77 秒。
+母亲：Windows 自带 Microsoft Yaoyao 中文合成语音，应用温和电话频段处理。
+学生：Windows 自带 Microsoft Kangkang 中文合成语音，降低音量以呈现近身、克制的回应。
+当前版本为合成配音原型；后续可直接以真人录音替换同名文件。
+
+ambience_room.wav：20 秒、低电平荧光灯与空气声循环，建议 AudioSource.volume 0.20—0.45。
+breath_sniff.wav：5.8 秒轻微呼吸和鼻息，建议非循环，靠近玩家位置播放，volume 0.35—0.65。
+card_beep.wav：0.28 秒双音刷卡确认，建议 volume 0.20—0.35。
+phone_dial.wav：3.2 秒克制的拨号等待音，建议 volume 0.25—0.45。
+phone_end.wav：1.8 秒听筒轻响与短促断线音，建议 volume 0.20—0.35。
+
+环境声、鼻息与交互提示均由本地程序生成，未使用外部素材。对白为本项目原创，无引用歌词或现成剧本。
+所有 WAV 均为 24 kHz、16 bit、单声道 PCM。不要添加持续背景音乐；保留对白后的空白与余韵。

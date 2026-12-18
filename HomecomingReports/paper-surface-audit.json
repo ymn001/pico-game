@@ -1,0 +1,161 @@
+{
+    "utc": "2026-11-01T12:18:47.6954645Z",
+    "pages": [
+        {
+            "name": "红笔批注",
+            "hierarchy": "02｜学生桌面 · 实体交互/试卷 · 可抓取翻看/红笔批注",
+            "font": "HomecomingChinese",
+            "shader": "TextMeshPro/Mobile/Distance Field",
+            "fontSize": 0.20999999344348908,
+            "faceAlpha": 1.0,
+            "frontDotUp": 1.0000001192092896,
+            "meshMinHeightAbovePage": 0.003000020980834961,
+            "characters": 31,
+            "visibleCharacters": 20,
+            "vertices": 80,
+            "triangles": 42,
+            "fontCharacters": 381,
+            "atlasWidth": 2048,
+            "atlasHeight": 2048,
+            "worldPosition": {
+                "x": -1.1200000047683716,
+                "y": 0.7900000214576721,
+                "z": 2.7200000286102297
+            },
+            "lossyScale": {
+                "x": 1.0,
+                "y": 1.000000238418579,
+                "z": 1.000000238418579
+            },
+            "localEuler": {
+                "x": 90.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "frontNormal": {
+                "x": 0.0,
+                "y": 1.0000001192092896,
+                "z": 1.1920928955078126e-7
+            },
+            "worldMeshSize": {
+                "x": 0.29956674575805666,
+                "y": 0.0,
+                "z": 0.18602657318115235
+            },
+            "worldMeshCenter": {
+                "x": -1.1203806400299073,
+                "y": 0.7900000214576721,
+                "z": 2.826326847076416
+            },
+            "pageTop": {
+                "x": -1.1200000047683716,
+                "y": 0.7870000004768372,
+                "z": 2.7200000286102297
+            }
+        },
+        {
+            "name": "试卷印刷",
+            "hierarchy": "02｜学生桌面 · 实体交互/试卷 · 可抓取翻看/试卷印刷",
+            "font": "HomecomingChinese",
+            "shader": "TextMeshPro/Mobile/Distance Field",
+            "fontSize": 0.1600000113248825,
+            "faceAlpha": 1.0,
+            "frontDotUp": 1.0000001192092896,
+            "meshMinHeightAbovePage": 0.001999974250793457,
+            "characters": 91,
+            "visibleCharacters": 69,
+            "vertices": 276,
+            "triangles": 140,
+            "fontCharacters": 381,
+            "atlasWidth": 2048,
+            "atlasHeight": 2048,
+            "worldPosition": {
+                "x": -1.1200000047683716,
+                "y": 0.7890000343322754,
+                "z": 2.7200000286102297
+            },
+            "lossyScale": {
+                "x": 1.0,
+                "y": 1.000000238418579,
+                "z": 1.000000238418579
+            },
+            "localEuler": {
+                "x": 90.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "frontNormal": {
+                "x": 0.0,
+                "y": 1.0000001192092896,
+                "z": 1.1920928955078126e-7
+            },
+            "worldMeshSize": {
+                "x": 0.2157578468322754,
+                "y": 0.0,
+                "z": 0.20632028579711915
+            },
+            "worldMeshCenter": {
+                "x": -1.1622929573059083,
+                "y": 0.7890000343322754,
+                "z": 2.8187148571014406
+            },
+            "pageTop": {
+                "x": -1.1200000047683716,
+                "y": 0.7870000004768372,
+                "z": 2.7200000286102297
+            }
+        },
+        {
+            "name": "错题本封面",
+            "hierarchy": "02｜学生桌面 · 实体交互/错题本 · 可抓取翻看/错题本封面",
+            "font": "HomecomingChinese",
+            "shader": "TextMeshPro/Mobile/Distance Field",
+            "fontSize": 0.1899999976158142,
+            "faceAlpha": 1.0,
+            "frontDotUp": 1.0000001192092896,
+            "meshMinHeightAbovePage": 0.001999974250793457,
+            "characters": 22,
+            "visibleCharacters": 14,
+            "vertices": 56,
+            "triangles": 30,
+            "fontCharacters": 381,
+            "atlasWidth": 2048,
+            "atlasHeight": 2048,
+            "worldPosition": {
+                "x": -0.6399999856948853,
+                "y": 0.8125,
+                "z": 2.8399999141693117
+            },
+            "lossyScale": {
+                "x": 1.0,
+                "y": 1.000000238418579,
+                "z": 1.000000238418579
+            },
+            "localEuler": {
+                "x": 90.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "frontNormal": {
+                "x": 0.0,
+                "y": 1.0000001192092896,
+                "z": 1.1920928955078126e-7
+            },
+            "worldMeshSize": {
+                "x": 0.11460304260253906,
+                "y": 0.0,
+                "z": 0.1194920539855957
+            },
+            "worldMeshCenter": {
+                "x": -0.6929025650024414,
+                "y": 0.8125,
+                "z": 2.936375856399536
+            },
+            "pageTop": {
+                "x": -0.6399999856948853,
+                "y": 0.8104999661445618,
+                "z": 2.8399999141693117
+            }
+        }
+    ]
+}

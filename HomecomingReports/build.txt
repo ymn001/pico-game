@@ -1,0 +1,5 @@
+Built 2026-11-01T20:18:46
+Assets/Scenes/归家VR/01_空教室.unity
+Assets/Scenes/归家VR/02_回家走廊.unity
+Assets/Scenes/归家VR/03_母亲来电.unity
+All geometry, interactions, audio sources, subtitle and fade UI are serialized in each scene.
